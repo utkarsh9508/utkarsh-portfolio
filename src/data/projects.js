@@ -94,7 +94,7 @@ export const projects = [
     flow: ['Thermal sensor', 'Resize and smooth', 'Threshold', 'Contours', 'UART output'],
     tech: ['Python', 'OpenCV', 'NumPy', 'MLX90640', 'Raspberry Pi'],
     status: 'Sep 2026',
-    github: 'https://github.com/utkarsh9508/packet',
+    github: 'https://github.com/utkarsh9508/thermal-person-detection',
     demo: '',
   },
 ]
