@@ -3,7 +3,7 @@ import photo from '../assets/utkarsh-portrait.webp'
 
 export const about = {
   photo,
-  photoAlt: 'Utkarsh Raj in a black suit and dark glasses, smiling',
+  photoAlt: 'Utkarsh Raj in a black suit, white shirt and glasses at the Asian University Presidents Forum 2026',
   lead: "I'm a third-year Computer Science student exploring software development, building my technical skills and working towards becoming a capable software engineer.",
   paragraphs: [
     'I study B.Tech Computer Science Engineering at VIT Vellore. The degree gives me the theory. Projects are where I find out whether I have understood it.',

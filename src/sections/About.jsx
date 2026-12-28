@@ -22,7 +22,7 @@ export default function About() {
             <Tilt className="border border-line bg-card p-3">
               <Wipe><div ref={frame} className="relative aspect-4/5 overflow-hidden bg-second">
                 <motion.img src={about.photo} alt={about.photoAlt} loading="lazy" width="880" height="1100" style={{ y, scale: 1.1 }} className="absolute inset-0 h-full w-full object-cover" />
-                <div className="absolute inset-0 bg-[linear-gradient(to_top,#0a0d0b_4%,rgb(10_13_11/.86)_19%,transparent_40%)]" />
+                <div className="absolute -inset-px bg-[linear-gradient(to_top,#0a0d0b_4%,rgb(10_13_11/.86)_19%,transparent_40%)]" />
                 <figcaption className="absolute inset-x-6 bottom-6">
                   <p className="metal font-display text-[2.6rem] leading-none font-bold tracking-tight uppercase">{site.name}</p>
                   <p className="mt-2 text-ink">{site.designations[0]}</p>
