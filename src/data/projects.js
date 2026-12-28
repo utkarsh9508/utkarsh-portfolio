@@ -31,7 +31,7 @@ export const projects = [
     imageAlt: 'Glowing stick figures performing a jumping jack, drawn from the synthetic motion data used to test the project',
     description: 'Turns a webcam feed into body joints, then sorts the movement into one of eight activities. A fitness coach counts squats and jumping jacks and gives live feedback on form.',
     problem: 'A single pose can belong to several actions, so the model has to learn how joints move together over time.',
-    contribution: 'Built in a team of two: the webcam pipeline, a graph neural network (ST-GCN), an adaptive graph version and a CNN-LSTM baseline to compare against.',
+    contribution: 'Solo project: the webcam pipeline, a graph neural network (ST-GCN), an adaptive graph version and a CNN-LSTM baseline to compare against.',
     highlights: [
       'MediaPipe turns each video frame into 33 body joints.',
       "ST-GCN treats those joints as a graph. The adaptive version also learns links that aren't bones.",
